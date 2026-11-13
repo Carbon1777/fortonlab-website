@@ -60,7 +60,8 @@
       ["youtube.com/", "click_channel_youtube"],
       ["dzen.ru/", "click_channel_dzen"],
       ["rutube.ru/", "click_channel_rutube"],
-      ["instagram.com/", "click_channel_instagram"]
+      ["instagram.com/", "click_channel_instagram"],
+      ["max.ru/", "click_channel_max"]
       ];
       document.addEventListener('click', function(e) {
         var a = e.target.closest && e.target.closest('a[href]');
@@ -162,6 +163,17 @@
       </a>
 
       <div class="community__grid">
+        <a class="channel" href="https://max.ru/id320601741170_biz" target="_blank" rel="noopener noreferrer">
+          <span class="channel__badge channel__badge--max" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 4.5a9.5 9.5 0 1 1-4.9 17.6L4.6 23.4l1.3-4.4A9.5 9.5 0 0 1 14 4.5z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="channel__body">
+            <span class="channel__name">MAX</span>
+            <span class="channel__desc">Новости и анонсы студии</span>
+          </span>
+          <span class="channel__arrow" aria-hidden="true">→</span>
+        </a>
+
         <a class="channel" href="https://vk.com/fortonlab" target="_blank" rel="noopener noreferrer">
           <span class="channel__badge channel__badge--vk" aria-hidden="true">
             <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15.4 20.5c-7 0-11-4.8-11.2-12.7h3.5c.1 5.8 2.7 8.3 4.7 8.8V7.8h3.3v5c2-.2 4.1-2.5 4.8-5h3.3c-.5 3.1-2.8 5.4-4.5 6.4 1.7.8 4.3 2.8 5.3 6.3h-3.6c-.8-2.5-2.7-4.4-5.3-4.6v4.6h-.3z" fill="currentColor"/></svg>
@@ -206,7 +218,7 @@
           <span class="channel__arrow" aria-hidden="true">→</span>
         </a>
 
-        <a class="channel channel--solo" href="https://www.instagram.com/forton_lab/" target="_blank" rel="noopener noreferrer">
+        <a class="channel" href="https://www.instagram.com/forton_lab/" target="_blank" rel="noopener noreferrer">
           <span class="channel__badge channel__badge--ig" aria-hidden="true">
             <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4.2" y="4.2" width="19.6" height="19.6" rx="6" stroke="currentColor" stroke-width="2.2"/><circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="2.2"/><circle cx="20.3" cy="7.7" r="1.5" fill="currentColor"/></svg>
           </span>

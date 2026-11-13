@@ -365,6 +365,7 @@ main {
 .channel__badge--yt { background: #FF0000; color: #fff; }
 .channel__badge--dzen { background: #0A0A0A; color: var(--gold-bright); }
 .channel__badge--rt { background: #14B8B8; color: #06201F; }
+.channel__badge--max { background: linear-gradient(135deg, #3FB8FF 0%, #6A4CFF 55%, #A23CF0 100%); color: #fff; }
 .channel__badge--ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); color: #fff; }
 
 .channel__body {
