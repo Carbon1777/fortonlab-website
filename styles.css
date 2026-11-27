@@ -210,6 +210,26 @@ main {
   align-items: flex-end;
 }
 
+.product__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.product__badge {
+  display: inline-flex;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(212, 166, 64, 0.1);
+  color: var(--gold-bright);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
 .product__name {
   font-family: var(--font-display);
   font-weight: 700;
@@ -545,6 +565,10 @@ main {
   .product--right .product__body,
   .product__body {
     align-items: center;
+  }
+
+  .product__heading {
+    justify-content: center;
   }
 
   .product__cta,
